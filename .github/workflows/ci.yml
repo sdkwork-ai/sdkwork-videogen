@@ -25,6 +25,7 @@ jobs:
     # whole path. One matrix rather than two jobs, so a step added here cannot be added to only
     # one of them.
     #
+    name: Check (${{ matrix.os }})
     # ffmpeg is installed on both matrix legs before tests run. Adding it to only one
     # of them would leave a red leg ambiguous between a product bug and a missing binary.
     runs-on: ${{ matrix.os }}

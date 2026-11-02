@@ -1,0 +1,16 @@
+{
+  "$schema": "https://sdkwork.com/schemas/agent-workflow.schema.json",
+  "schemaVersion": "2026-06-06.agent.workflow.v1",
+  "workflowRole": "third-party",
+  "app": {
+    "id": "videogen",
+    "name": "Hypit (vendored upstream)",
+    "repository": "sdkwork-ai/sdkwork-videogen",
+    "sourcePath": "."
+  },
+  "release": {
+    "artifactPrefix": "hypit",
+    "defaultVersion": "0.2.17"
+  },
+  "targets": []
+}
