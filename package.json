@@ -110,7 +110,7 @@
   "bin": {
     "hypit": "./bin/hypit.mjs"
   },
-  "packageManager": "pnpm@10.33.0",
+  "packageManager": "pnpm@12.29.0",
   "files": [
     "bin",
     "dist/public/**/*.d.ts",
@@ -299,11 +299,5 @@
     "typescript": "5.9.3",
     "vite": "8.2.2",
     "cjs-module-lexer": "2.2.1"
-  },
-  "pnpm": {
-    "overrides": {
-      "react": "19.3.1",
-      "react-dom": "19.3.1"
-    }
   }
 }
