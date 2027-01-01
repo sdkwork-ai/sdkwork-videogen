@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "standard": "OPEN_LIBS_SPEC.md",
+  "repository": "sdkwork-videogen",
+  "exceptions": [
+    {
+      "path": "packages/build-result-s3/package.json",
+      "capability": "storage.s3.node-runtime",
+      "providers": [
+        "aws"
+      ],
+      "reason": "The TypeScript build-result package runs in Node and needs an S3 object client; sdkwork-open-libs is a Rust library workspace and cannot be imported directly by this package.",
+      "owner": "sdkwork-videogen maintainers",
+      "expires": "2027-06-30",
+      "replacement": "Move S3 access behind an open-libs-backed service or introduce a generated SDK bridge for TypeScript consumers."
+    },
+    {
+      "path": "packages/resource-store-s3/package.json",
+      "capability": "storage.s3.node-runtime",
+      "providers": [
+        "aws"
+      ],
+      "reason": "The TypeScript resource-store package uses the AWS S3 SDK for streaming, multipart, and object operations; sdkwork-open-libs is a Rust library workspace.",
+      "owner": "sdkwork-videogen maintainers",
+      "expires": "2027-06-30",
+      "replacement": "Move S3 access behind an open-libs-backed service or introduce a generated SDK bridge for TypeScript consumers."
+    }
+  ]
+}
