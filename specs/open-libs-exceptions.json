@@ -24,6 +24,17 @@
       "owner": "sdkwork-videogen maintainers",
       "expires": "2027-06-30",
       "replacement": "Move S3 access behind an open-libs-backed service or introduce a generated SDK bridge for TypeScript consumers."
+    },
+    {
+      "path": "scripts/pack-distribution.mjs",
+      "capability": "build.asset-distribution-source",
+      "providers": [
+        "google_cloud_storage"
+      ],
+      "reason": "Build distribution tooling downloads showcase assets from an existing public GCS bucket; this is a Node build script outside the Rust workspace.",
+      "owner": "sdkwork-videogen maintainers",
+      "expires": "2027-06-30",
+      "replacement": "Move asset distribution behind an open-libs-backed service or a generated build-tooling bridge."
     }
   ]
 }
